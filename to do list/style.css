@@ -1,0 +1,84 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,100..400;1,100..300&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Open Sans", sans-serif;
+}
+.container{
+    min-height: 100vh;
+    background-color: rgb(154, 67, 82);
+    padding: 10px;
+}
+.todo-list{
+background-color: aliceblue;
+max-width: 540px;
+margin: 100px auto 20px;
+padding:40px 30px 70px ;
+border-radius:10px ;
+}
+.title{
+    display: flex;
+    align-items: center;
+    margin: 10px;
+}
+.icon{
+    width: 50px;
+    margin-left: 10px;
+}
+.todo-list.row{
+    display: flex;
+    align-items:center ;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+.row input{
+    background-color:cadetblue;
+    border: none;
+    outline: none;
+    padding: 12px;
+    width:80% ;
+    border-radius: 5px;
+    font-size: 14px;
+}
+.btn{
+    border: none;
+    background-color: cadetblue;
+    color: aliceblue;
+    border-radius: 5px;
+    padding: 12px 30px;
+}
+#task_list li{
+    list-style: none;
+    font-size:18px ;
+    padding:20px 9px 20px 30px ;
+    position: relative;
+}
+#task_list li span{
+    position: absolute;
+    right: 10px;
+    top:14px;
+    text-align: center;
+    font-size: 25px;
+}
+#task_list li::before{
+    content: '';
+    position: absolute;
+    top:14px;
+    left:0px;
+    width:28px ;
+    height: 28px;
+    cursor: pointer;
+    background: url("radio_button_unchecked_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png")center/cover;
+}
+#task_list li.checked{
+    text-decoration: line-through;
+
+}
+#task_list li.checked::before{
+    background: url("check_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.png")center/cover;
+}
